@@ -1,4 +1,4 @@
-<div align='center'>
+<div align='right' border='1px solid black'>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=40&pause=1000&color=000BF7&width=700&height=120&lines=Hei%2C+min%C3%A4+olen+Ivo+Petr%C3%B4nio!+%F0%9F%93%B1;Hallo%2C+ich+bin+Ivo+Petr%C3%B4nio!+%F0%9F%91%BE;Hello%2C+I+am+Ivo+Petr%C3%B4nio!+%F0%9F%92%BB" alt="Typing SVG" /></a>
 </div>
 
