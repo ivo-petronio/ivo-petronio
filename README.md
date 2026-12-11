@@ -12,7 +12,7 @@
   
   <p>
     <img align="absmiddle" width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/f23b9733-5ab7-4dd6-9468-6720f142e221" />
-    &nbsp;&nbsp;&nbsp;&nbsp;<b> I am currently working in mobile development. </b>
+    &nbsp;&nbsp;&nbsp;&nbsp;<b> Currently working in mobile development. </b>
   </p>
 
 <br />
