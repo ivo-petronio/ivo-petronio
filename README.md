@@ -35,13 +35,21 @@
 
 <a href="https://git.io/typing-svg">
   <picture>
+    <!-- Tema Escuro (Dark) -->
     <source 
       media="(prefers-color-scheme: dark)" 
-      srcset="https://demolab.com?https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
+      srcset="[https://demolab.com](https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly)" 
     />
+    <!-- Tema Claro (Light) -->
+    <source 
+      media="(prefers-color-scheme: light)" 
+      srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
+    />
+    <!-- Fallback padrão -->
     <img 
       src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
       alt="Typing SVG" 
     />
   </picture>
 </a>
+
