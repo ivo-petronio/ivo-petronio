@@ -16,39 +16,22 @@
 
 <br />
 
-<div align="center">
+<!-- Quadros de Estatísticas (Lado a Lado) -->
+<p align="center">
   <picture>
-    <source
-      srcset="https://vercel.app"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://vercel.app"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img
-      height="150em"
-      src="https://vercel.app"
-      alt="GitHub Stats"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" />
+    <img height="165" src="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=default&hide_border=true&bg_color=ffffff" />
+    <img height="165" src="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
+  </picture>
+</p>
 
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://vercel.app"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img
-      height="150em"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"
-      alt="Top Languages"
-    />
-  </picture>
-</div>
+<br />
 
 <br />
 
