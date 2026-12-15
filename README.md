@@ -7,6 +7,11 @@
     </picture>
   </a>
 </div>
+
+<div align="left">
+  <h2 align="left"> About Me </h3>
+</div>
+
 <div align="left">
       <p> <img align="absmiddle" width="35" height="35" alt="Dev" src="https://github.com/user-attachments/assets/9db10ee5-7b26-4be4-99dc-c16d19fb501a" /><i><b>&nbsp;&nbsp;&nbsp; Full-Stack Dev </b> </i> </p>
       <p> <img align="absmiddle" width="35" height="35" alt="mobile" src="https://github.com/user-attachments/assets/100dd252-f88e-460a-af93-675a92d65f2e" /> <b><i> &nbsp;&nbsp;&nbsp;Currently working in mobile development. </i> </b> </p>
@@ -22,14 +27,10 @@
 <div align="center">
   <a href="https://github.com/ivo-petronio">
   <img height="150em" src="https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=dark&include_all_commits=true&count_private=false"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=7&theme=dark"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"/>
 </div>
 
 <br />
 
-<div align="center">
-  <h3> My Primary Stack Development </h3>
-</div>
-<br />
 
 
