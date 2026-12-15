@@ -16,36 +16,47 @@
 
 <br />
 
-<!-- Quadros de Estatísticas (Lado a Lado) -->
-<p align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" />
-    <img height="165" src="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+    <source
+      srcset="https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=dark&include_all_commits=true&count_private=false"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://vercel.app"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img
+      height="150em"
+      src="https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=dark&include_all_commits=true&count_private=false"
+      alt="GitHub Stats"
+    />
   </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=default&hide_border=true&bg_color=ffffff" />
-    <img height="165" src="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
-  </picture>
-</p>
 
-<br />
+  <picture>
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://vercel.app"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img
+      height="150em"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"
+      alt="Top Languages"
+    />
+  </picture>
+</div>
 
 <br />
 
 <h3>My Primary Dev Stack</h3>
 <br />
 <p>
-  <h3>My Primary Dev Stack</h3>
-<br />
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=light" />
-    <img alt="My Primary Dev Stack" src="[COLE_AQUI_O_LINK_DARK](https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=dark)" />
-  </picture>
-</p>
-
+  <img height="50" width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" />
+  <img height="50" width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" />
+  <img height="50" width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/firebase.png" />
+  <img height="50" width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png" />
 </p>
