@@ -19,15 +19,15 @@
 <!-- Quadros de Estatísticas (Lado a Lado) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" />
-    <img height="165" src="BASE_STATS/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" />
+    <img height="165" src="https://vercel.app/api?username=ivo-petronio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=default&hide_border=true&bg_color=ffffff" />
-    <img height="165" src="BASE_STATS/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=default&hide_border=true&bg_color=ffffff" />
+    <img height="165" src="https://vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
   </picture>
 </p>
 
