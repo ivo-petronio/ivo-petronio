@@ -8,11 +8,9 @@
   </a>
 </div>
 <div>
-      <p> <img width="35" height="35" alt="celular" src="https://github.com/user-attachments/assets/6cc8138b-09f8-45df-a1d4-b270da28a440" />
-
- <i> Front End / Mobile Developer </i> </p>
-      <p> <i> Currently working in mobile development. </i> </p>
-      <p> <i> API and game development enthusiast. </i> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="antivirus" src="https://github.com/user-attachments/assets/9db10ee5-7b26-4be4-99dc-c16d19fb501a" /> <i> &nbsp;&nbsp;&nbsp; Full Stack Dev </i> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="celular" src="https://github.com/user-attachments/assets/100dd252-f88e-460a-af93-675a92d65f2e" /> <i> &nbsp;&nbsp;&nbsp;Currently working in mobile development. </i> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="controle" src="https://github.com/user-attachments/assets/c26d2a5f-b379-4355-8db4-fd497ef54c0c" /> <i> &nbsp;&nbsp;&nbsp;API and game development enthusiast. </i> </p>
 </div>
   </p>
   
@@ -20,9 +18,8 @@
 </div>
 
 <br />
-<br />
 
-<h2 align="center"> My Primary Stack Development </h2>
+<h3 align="center" > My Primary Stack Development </h3>
 <br />
 
 
