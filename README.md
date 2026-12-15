@@ -58,6 +58,6 @@
 
   <br />
   
-  [![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=3)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=10)](https://skillicons.dev)
 
 </div>
