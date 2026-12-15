@@ -8,7 +8,7 @@
   </a>
 </div>
 <div>
-      <p> <img width="40" height="40" alt="antivirus" src="https://github.com/user-attachments/assets/f29aed4c-7930-4cd2-8db4-74d9c726298f" />
+      <p> <img width="640" height="640" alt="antivirus" src="https://github.com/user-attachments/assets/ade2fd8c-edcc-4d9a-a40f-4275c67d76da" />
  <i> Front End / Mobile Developer </i> </p>
       <p> <i> Currently working in mobile development. </i> </p>
       <p> <i> API and game development enthusiast. </i> </p>
