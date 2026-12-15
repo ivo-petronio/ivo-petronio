@@ -40,7 +40,7 @@
       srcset="[https://demolab.com](https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly)" 
     />
     <img 
-      src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
+      src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000000&repeat=false&width=435&lines=My+Primmary+Development+Stack" 
       alt="Typing SVG" 
     />
   </picture>
