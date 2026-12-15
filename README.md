@@ -23,7 +23,7 @@
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://vercel.app"
+      srcset="[https://vercel.app](https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=default&include_all_commits=true&count_private=false)"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
     <img
