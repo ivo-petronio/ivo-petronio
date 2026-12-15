@@ -8,8 +8,8 @@
   </a>
 </div>
 <div>
-      <p> <i> <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/a81ab8a4-6589-4b4a-801e-b903eebbe550" />
- Front End / Mobile Developer </i> </p>
+      <p> <img width="40" height="40" alt="antivirus" src="https://github.com/user-attachments/assets/f29aed4c-7930-4cd2-8db4-74d9c726298f" />
+ <i> Front End / Mobile Developer </i> </p>
       <p> <i> Currently working in mobile development. </i> </p>
       <p> <i> API and game development enthusiast. </i> </p>
 </div>
