@@ -33,7 +33,6 @@
 <br />
 <br />
 
-<div>
 <a href="https://git.io/typing-svg">
   <picture>
     <source 
@@ -46,7 +45,7 @@
     />
   </picture>
 </a>
-</div>
+
 
 
 
