@@ -38,9 +38,14 @@
 <h3>My Primary Dev Stack</h3>
 <br />
 <p>
+  <h3>My Primary Dev Stack</h3>
+<br />
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev" />
-    <img alt="My Primary Dev Stack" src="https://skillicons.dev" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=light" />
+    <img alt="My Primary Dev Stack" src="[COLE_AQUI_O_LINK_DARK](https://skillicons.dev/icons?i=c,react,ts,firebase,nodejs,postgres&theme=dark)" />
   </picture>
+</p>
+
 </p>
