@@ -39,7 +39,7 @@
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://vercel.app"
+      srcset="[https://vercel.app](https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=default)"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
     <img
