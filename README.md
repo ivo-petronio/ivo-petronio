@@ -55,4 +55,4 @@
 <h3>My Primary Dev Stack</h3>
 <br />
 
-[![My Skills](https://skillicons.dev/icons?i=react,node_js,js,typescript,firebase,&perline=3)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,node,js,typescript,firebase,&perline=3)](https://skillicons.dev)
