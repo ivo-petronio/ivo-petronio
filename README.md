@@ -8,30 +8,20 @@
   </a>
 </div>
 
-
-<div align='center'>
-  <p>
-    <img align="absmiddle" width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/3d3711a1-acb3-4118-bed2-93492368ff70" />
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b> Front End / Mobile Developer </b>
+      Front End / Mobile Developer
+    
+      Currently working in mobile development.
+      
+      API and game development enthusiast. </b></li>
   </p>
   
   <br />
-  
-  <p>
-    <img align="absmiddle" width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/f23b9733-5ab7-4dd6-9468-6720f142e221" />
-    &nbsp;&nbsp;&nbsp;&nbsp;<b> Currently working in mobile development. </b>
-  </p>
-
-<br />
-
- <p> 
-    <img align="absmiddle" width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/ba3be24e-9b5c-4956-8312-eda7a6e4a491" />
-    &nbsp;&nbsp;&nbsp;&nbsp; <b> API and game development enthusiast. </b>
-  </p>
 </div>
 
 <br />
 <br />
 
-<h2 align="center"> My Primmary Stack Development </h2>
+<h2 align="center"> My Primary Stack Development </h2>
+<br />
+
 
