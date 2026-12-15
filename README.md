@@ -55,7 +55,7 @@
 <br />
 
 <div align="center">
-  <picture align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&weight=400&size=24&duration=1&pause=999999999999999&color=FFFFFF&center=true&repeat=false&width=350&lines=My+Tool+Ecosystem"
       media="(prefers-color-scheme: dark)"/>
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&weight=400&size=24&duration=1&pause=9999999999999999&color=000000&center=true&repeat=false&width=350&lines=My+Tool+Ecosystem"
