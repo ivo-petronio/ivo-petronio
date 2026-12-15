@@ -61,3 +61,9 @@
   [![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=10)](https://skillicons.dev)
 
 </div>
+
+<br />
+
+<div align="center">
+  [![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev)
+</div>
