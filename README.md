@@ -12,7 +12,7 @@
 <div align='center'>
   <p>
     <img align="absmiddle" width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/3d3711a1-acb3-4118-bed2-93492368ff70" />
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b> Software Engineer </b>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b> Front End / Mobile Developer </b>
   </p>
   
   <br />
@@ -33,23 +33,5 @@
 <br />
 <br />
 
-<a href="https://git.io/typing-svg">
-  <picture>
-    <!-- Tema Escuro (Dark) -->
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="[https://demolab.com](https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=My+Primmary+Development+Stack)" 
-    />
-    <!-- Tema Claro (Light) -->
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000&repeat=false&width=435&lines=My+Primmary+Development+Stack" 
-    />
-    <!-- Fallback padrão -->
-    <img 
-      src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=My+Primmary+Development+Stack" 
-      alt="Typing SVG"
-    />
-  </picture>
-</a>
+<h2 align="center"> My Primmary Stack Development </h2>
 
