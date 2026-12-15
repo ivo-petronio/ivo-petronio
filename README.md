@@ -20,7 +20,9 @@
 <br />
 
 <div align="center">
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ivo-petronio&theme=buefy&timezone=-3&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D&mode=weekly" alt="GitHub Streak" /></a>
+  <a href="https://github.com/ivo-petronio">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=dark&include_all_commits=true&count_private=false"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=7&theme=dark"/>
 </div>
 
 <br />
