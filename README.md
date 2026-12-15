@@ -38,17 +38,17 @@
     <!-- Tema Escuro (Dark) -->
     <source 
       media="(prefers-color-scheme: dark)" 
-      srcset="[https://demolab.com](https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly)" 
+      srcset="[https://demolab.com](https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=My+Primmary+Development+Stack)" 
     />
     <!-- Tema Claro (Light) -->
     <source 
       media="(prefers-color-scheme: light)" 
-      srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
+      srcset="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=000&repeat=false&width=435&lines=My+Primmary+Development+Stack" 
     />
     <!-- Fallback padrão -->
     <img 
-      src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=The+five+boxing+wizards+jump+quickly" 
-      alt="Typing SVG" 
+      src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&size=25&duration=1&pause=9999999&color=FFF&repeat=false&width=435&lines=My+Primmary+Development+Stack" 
+      alt="Typing SVG"
     />
   </picture>
 </a>
