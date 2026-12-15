@@ -7,12 +7,12 @@
     </picture>
   </a>
 </div>
-
-      Front End / Mobile Developer
-    
-      Currently working in mobile development.
-      
-      API and game development enthusiast. </b></li>
+<div>
+      <p> <i> <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/a81ab8a4-6589-4b4a-801e-b903eebbe550" />
+ Front End / Mobile Developer </i> </p>
+      <p> <i> Currently working in mobile development. </i> </p>
+      <p> <i> API and game development enthusiast. </i> </p>
+</div>
   </p>
   
   <br />
