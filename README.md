@@ -20,6 +20,12 @@
 <br />
 
 <div align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ivo-petronio&theme=ocean-gradient&timezone=-3&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D&mode=weekly" alt="GitHub Streak" /></a>
+</div>
+
+<br />
+
+<div align="center">
   <h3> My Primary Stack Development </h3>
 </div>
 <br />
