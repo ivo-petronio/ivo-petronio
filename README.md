@@ -52,7 +52,12 @@
 
 <br />
 
-<h3>My Primary Dev Stack</h3>
-<br />
+<div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=3)](https://skillicons.dev)
+## My Primary Dev Stack
+
+  <br />
+  
+  [![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=3)](https://skillicons.dev)
+
+</div>
