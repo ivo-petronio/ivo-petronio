@@ -9,7 +9,6 @@
 </div>
 
 <div align="left">
-  <h2 align="left"> About Me </h3>
 </div>
 
 <div align="left">
@@ -29,8 +28,13 @@
   <img height="150em" src="https://github-readme-stats.vercel.app/api?username=ivo-petronio&show_icons=true&theme=dark&include_all_commits=true&count_private=false"/>
   <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivo-petronio&layout=compact&langs_count=6&theme=dark"/>
 </div>
-
 <br />
+<br />
+<h3> My Primary Dev Stack</h3>
+<br />
+<img height=50 width=50 src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" />
+<img height=50 width=50 src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" />
+
 
 
 
