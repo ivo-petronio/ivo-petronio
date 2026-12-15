@@ -54,7 +54,9 @@
 
 <div align="center">
 
-## My Primary Dev Stack
+<hr />
+
+# My Primary Dev Stack
 
   <br />
   
@@ -63,9 +65,3 @@
 </div>
 
 <br />
-
-<div align="center">
-  
-  [![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev)
-  
-</div>
