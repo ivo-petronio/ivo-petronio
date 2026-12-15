@@ -53,15 +53,13 @@
 <br />
 
 <div align="center">
-
-<hr />
-
-<div>
-  <h3> My Tool Ecosystem </h3>
-    
   <br />
-    
+  
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Prop+Single&weight=700&size=24&duration=99999999999&pause=1&color=000000&repeat=false&width=435&lines=My+Tool+Ecosystem" alt="Typing SVG" />
+  
+  <br />
+  
   [![My Skills](https://skillicons.dev/icons?i=react,nodejs,typescript,firebase,&perline=10)](https://skillicons.dev)
-    
+  
   <br />
 </div>
