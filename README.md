@@ -8,9 +8,9 @@
   </a>
 </div>
 <div>
-      <p> <img align="absmiddle" width="35" height="35" alt="Dev" src="https://github.com/user-attachments/assets/9db10ee5-7b26-4be4-99dc-c16d19fb501a" /><i>&nbsp;&nbsp;&nbsp; Full-Stack Dev </i> </p>
-      <p> <img align="absmiddle" width="35" height="35" alt="mobile" src="https://github.com/user-attachments/assets/100dd252-f88e-460a-af93-675a92d65f2e" /> <i> &nbsp;&nbsp;&nbsp;Currently working in mobile development. </i> </p>
-      <p> <img align="absmiddle" width="35" height="35" alt="game" src="https://github.com/user-attachments/assets/c26d2a5f-b379-4355-8db4-fd497ef54c0c" /> <i> &nbsp;&nbsp;&nbsp;API and game development enthusiast. </i> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="Dev" src="https://github.com/user-attachments/assets/9db10ee5-7b26-4be4-99dc-c16d19fb501a" /><i><b>&nbsp;&nbsp;&nbsp; Full-Stack Dev </b> </i> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="mobile" src="https://github.com/user-attachments/assets/100dd252-f88e-460a-af93-675a92d65f2e" /> <b><i> &nbsp;&nbsp;&nbsp;Currently working in mobile development. </i> </b> </p>
+      <p> <img align="absmiddle" width="35" height="35" alt="game" src="https://github.com/user-attachments/assets/c26d2a5f-b379-4355-8db4-fd497ef54c0c" /> <b> <i> &nbsp;&nbsp;&nbsp;API and game development enthusiast. </i> </b> </p>
 </div>
   </p>
   
