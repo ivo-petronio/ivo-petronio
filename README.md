@@ -11,7 +11,7 @@
 <div align="left">
   <p><img align="absmiddle" width="35" height="35" alt="Dev" src="https://github.com/user-attachments/assets/9db10ee5-7b26-4be4-99dc-c16d19fb501a" /> <b>&nbsp;&nbsp;&nbsp;Full-Stack Dev</b> </p>
   <p><img align="absmiddle" width="35" height="35" alt="mobile" src="https://github.com/user-attachments/assets/100dd252-f88e-460a-af93-675a92d65f2e" /> <b> &nbsp;&nbsp;&nbsp;Currently working in mobile development</b></p>
-  <p><img align="absmiddle" width="35" height="35" alt="game" src="https://github.com/user-attachments/assets/c26d2a5f-b379-4355-8db4-fd497ef54c0c" /> <b> &nbsp;&nbsp;&nbsp;API and game development enthusias </b></p>
+  <p><img align="absmiddle" width="35" height="35" alt="game" src="https://github.com/user-attachments/assets/c26d2a5f-b379-4355-8db4-fd497ef54c0c" /> <b> &nbsp;&nbsp;&nbsp;API and game development enthusiast </b></p>
 </div>
 
 <br />
